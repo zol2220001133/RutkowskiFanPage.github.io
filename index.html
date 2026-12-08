@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Fanpage Rutkowskiego</title>
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Rutkowski Fanpage</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Przełącz nawigację">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#Historia">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Sprawy">Sprawy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Uniwersum">Uniwersum</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Afery">Afery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Foteczki">Foteczki</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <section id="Foteczki" class="mb-5">
+            <h2 class="h4 mb-3 text-center">Foteczki</h2>
+            <div id="kotyKaruzela" class="carousel slide col-lg-8 mx-auto shadow-sm rounded overflow-hidden"
+                data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#kotyKaruzela" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slajd 1"></button>
+                    <button type="button" data-bs-target="#kotyKaruzela" data-bs-slide-to="1"
+                        aria-label="Slajd 2"></button>
+                    <button type="button" data-bs-target="#kotyKaruzela" data-bs-slide-to="2"
+                        aria-label="Slajd 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT81kHVmbNY_W3b2wugz6cHXg3XBtG2kYbmmG4lf49dJzJjrWEDQBunzP-T&s=10"
+                            alt="Kot siedzi na parapecie o wschodzie słońca" class="d-block w-100 object-fit-cover"
+                            style="height: 400px;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                            <h5>Najnowsze zdjęcie rutkowskiego</h5>
+                            <p class="mb-0">Każdy poranek zaczyna od bronienia winnych</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4FLVCMBWXhPVjctALog1EIhaeFIah4UtzCSxUFDJTcTE6FD0pVGpKwiFh&s=10"
+                            alt="Kot bawi się kłębkiem wełny" class="d-block w-100 object-fit-cover"
+                            style="height: 400px;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                            <h5>Podcast jak dla celebryty</h5>
+                            <p class="mb-0">(ale kwadrat damn)</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://ocdn.eu/pulscms-transforms/1/6Tbk9kqTURBXy80MDgyMWNjMDk0ZGQ2N2E3MWIzMjk1ZTQ0N2ExYWZiYy5qcGVnkpUDAM0BUs0HDM0D95MFzQSwzQKk3gABoTAB"
+                            alt="Kot śpi" class="d-block w-100 object-fit-cover" style="height: 400px;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                            <h5>Były kandydat do parlamentu europejskiego i były członek ZOMO</h5>
+                            <p class="mb-0">(Od 2010r do x.8.2026 nie miał licencji detektywistycznej)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#kotyKaruzela" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Poprzedni</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#kotyKaruzela" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Następny</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="Uniwersum">
+            <h2 class="h4 mb-3">Uniwersum</h2>
+            <div class="row g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rutkowski_Krzysztof_%28cropped%29.JPG/250px-Rutkowski_Krzysztof_%28cropped%29.JPG?utm_source=pl.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+                            class="card-img-top object-fit-cover" style="height: 240px;" alt="Krzysztof Rutkowski">
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Rutkowski</h5>
+                            <p class="card-text">Działalność Krzysztofa Rutkowskiego od lat budzi poważne kontrowersje i
+                                spotyka się z ostrą krytyką ze strony prawników, dziennikarzy oraz służb państwowych.
+                                Główne zarzuty dotyczą zamieniania trudnych śledztw i ludzkich tragedii w medialny
+                                spektakl, nastawiony przede wszystkim na autopromocję. Krytycy wskazują na brak licencji
+                                detektywistycznej oraz liczne wyroki sądowe, między innymi za prowadzenie działalności
+                                bez wymaganych uprawnień, bezprawne pozbawienie wolności czy udział w praniu brudnych
+                                pieniędzy. Wskazuje się również, że spektakularne akcje z udziałem uzbrojonych i
+                                zamaskowanych pracowników często utrudniają pracę policji oraz prokuratury, a granica
+                                między pomocą poszkodowanym a autopromocją staje się całkowicie nieczytelna.</p>
+                            </p>
+                            <a target="_blank" rel="noopener noreferrer"
+                                href="https://pl.wikipedia.org/wiki/Krzysztof_Rutkowski_(ur._1960)"
+                                class="btn btn-secondary mt-auto">Dowiedz się więcej</a>
+                        </div>
+                        <div class="card-footer text-muted small">
+                            Wszystkie wiadomości są na podstawie faktów
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KARTA 2 (kolejna w rzędzie) -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://cdn.galleries.smcloud.net/t/galleries/gf-6gc1-xufZ-y3Eg_detektyw-rutkowski-poswiecil-swoje-auta-994x828.jpg"
+                            class="card-img-top object-fit-cover" style="height: 240px;" alt="Styl i wizerunek">
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Rutkowski Patrol</h5>
+                            <p class="card-text">Działalność grupy Rutkowski Patrol budzi liczne kontrowersje prawne i
+                                etyczne. Eksperci często zarzucają grupie przekraczanie uprawnień przysługujących
+                                prywatnym podmiotom oraz wchodzenie w kompetencje policji, co w niektórych przypadkach
+                                kończyło się wyrokami sądowymi za nielegalne działania czy bezprawne pozbawienie
+                                wolności.
+                                Krytycy wskazują również na nadmierną medialność akcji. Zamiast dyskretnej pracy
+                                operacyjnej, interwencje często przybierają formę widowiskowych pokazów z udziałem
+                                kamer, co może utrudniać oficjalne śledztwa i naruszać prywatność zaangażowanych osób.
+                                Z drugiej strony zwolennicy doceniają determinację oraz szybkie zaangażowanie w sprawy,
+                                w których organy ścigania wydają się bezradne, co czasem pozwala nagłośnić głośne
+                                zaginięcia.</p>
+                            <a href="#" class="btn btn-secondary mt-auto">Dowiedz się więcej</a>
+                        </div>
+                        <div class="card-footer text-muted small">
+                            Wszystkie wiadomości są na podstawie faktów
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KARTA 3 (trzecia w rzędzie) -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://bi.im-g.pl/im/36/8a/1f/z33072182IER,Micha-Kolodziejczak-i-Krzysztof-Rutkowski.jpg"
+                            class="card-img-top object-fit-cover" style="height: 240px;" alt="Biuro detektywistyczne">
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Michał Kołódziejczak</h5>
+                            <p class="card-text"> W 2026 roku były wiceminister rolnictwa zdecydował się na bliską
+                                współpracę z Rutkowskim w obliczu poważnego kryzysu wizerunkowego i zarzutów
+                                obyczajowych. Eksperci od wizerunku oraz komentatorzy polityczni krytykowali go za
+                                zastąpienie profesjonalnej komunikacji kryzysowej i drogi prawnej medialnymi
+                                konferencjami, które w ocenie prokuratury nie zawierały podstaw do wszczęcia śledztwa
+                            </p>
+                            <a href="#" class="btn btn-secondary mt-auto">Dowiedz się więcej</a>
+                        </div>
+                        <div class="card-footer text-muted small">
+                            Wszystkie wiadomości są na podstawie faktów
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Sprawy">
+            <p class="d-inline-flex gap-1">
+                <a class="btn mt-5 btn-secondary" data-bs-toggle="collapse" href="#collapseExample" role="button"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    Dowiedz się więcej na temat Spraw "Detektywa" Rutkowskiego
+                </a>
+            <div class="collapse" id="collapseExample">
+                <div class="card card-body">
+                    Krzysztof Rutkowski ma za sobą setki głośnych interwencji medialnych, ale także kilkanaście procesów
+                    sądowych, w których sam występował jako oskarżony. Przez ponad trzy dekady działalności (w tym
+                    okresy bez licencji detektywistycznej, odzyskanej dopiero w 2026 roku) brał udział zarówno w
+                    najgłośniejszych śledztwach w Polsce, jak i w głośnych konfliktach z prawem.
+                    Opisanie wszystkich spraw z jego udziałem jest niemożliwe, ponieważ jego biuro zrealizowało ich
+                    przez ponad 30 lat tysiące. Poniżej znajduje się podsumowanie najważniejszych interwencji
+                    detektywistycznych oraz kluczowych spraw karnych, w których sam zasiadał na ławie oskarżonych.
+
+                    Najgłośniejsze interwencje detektywistyczne
+
+                    Rutkowski zyskał ogólnopolską rozpoznawalność na początku lat 2000. dzięki programowi telewizyjnemu
+                    „Detektyw” i widowiskowym akcjom swoich uzbrojonych grup.
+                    • Sprawa Madzi z Sosnowca (2012). Rutkowski włączył się w poszukiwania zaginionego niemowlęcia, co
+                    przyniosło mu gigantyczny rozgłos medialny. Podczas nagrywanej ukrytą kamerą rozmowy doprowadził do
+                    tego, że matka dziecka, Katarzyna W., przyznała się, że dziewczynka nie żyje i wskazała miejsce
+                    ukrycia zwłok.
+                    • Odbicie małej Nikoli z Norwegii (2011). Jego ludzie zorganizowali głośną akcję wywiezienia z
+                    Norwegii 9-letniej polskiej dziewczynki, którą tamtejszy urząd ds. dzieci (Barnevernet) odebrał
+                    rodzicom i umieścił w rodzinie zastępczej.
+                    • Szantażysta Edyty Górniak (2006). Biuro Rutkowskiego zorganizowało prowokację w jednym z hoteli,
+                    która doprowadziła do zatrzymania mężczyzny żądającego 200 tys. złotych za niepublikowanie
+                    kompromitujących materiałów o piosenkarce.
+                    • Szturm na rafinerię Glimar w Gorlicach (2012). Ponad stu zamaskowanych pracowników jego firmy
+                    (Rutkowski Patrol) zajęło teren upadającej rafinerii na zlecenie jednego z podmiotów spierających
+                    się o majątek zakładu. Interweniowała policja, a akcja wywołała ogólnopolską debatę o granicach
+                    działania prywatnych firm ochroniarskich.
+                    • Rozbicie gangu sutenerów w powiecie tomaszowskim. W ramach akcji realizowanej wspólnie z mediami
+                    doprowadził do zebrania dowodów przeciwko grupie zajmującej się stręczycielstwem oraz handlem
+                    fałszywymi banknotami i papierosami.
+                    • Sprawa Ewy Tylman (2015–2016) oraz Iwony Wieczorek. Rutkowski angażował się w najgłośniejsze
+                    zaginięcia w Polsce, organizując konferencje prasowe i własne poszukiwania. Działania te były często
+                    krytykowane przez policję i prokuraturę jako utrudniające oficjalne śledztwa.
+                    • Strajk kierowców w Gräfenhausen (2023). Jego uzbrojeni ludzie w pojazdach opancerzonych pojawili
+                    się na niemieckim parkingu, aby zastraszyć strajkujących kierowców z Europy Wschodniej, domagających
+                    się wypłaty zaległych pensji od polskiego przewoźnika. Interweniowała niemiecka policja, zatrzymując
+                    członków ekipy Rutkowskiego.
+
+                    Sprawy sądowe, w których oskarżonym był Krzysztof Rutkowski
+
+                    Działalność Rutkowskiego wielokrotnie kończyła się dla niego zarzutami prokuratorskimi i wyrokami
+                    sądowymi w Polsce oraz za granicą.
+                    • Afera śląskiej mafii paliwowej (wyrok z 2015 r.). To najpoważniejsza sprawa w jego życiorysie. Sąd
+                    skazał go prawomocnie na 1,5 roku bezwzględnego więzienia oraz przepadek korzyści majątkowych za
+                    pranie brudnych pieniędzy (chodziło o wystawianie fikcyjnych faktur na kwotę ponad 2,3 mln zł) oraz
+                    powoływanie się na wpływy. Rutkowski odsiedział część wyroku w areszcie śledczym, a resztę kary
+                    odbył w systemie dozoru elektronicznego.
+                    • Wyrok w Belgii za bezprawne zatrzymanie (2007). Sąd w Antwerpii skazał go na 1,5 roku więzienia za
+                    bezprawne zatrzymanie na terenie Belgii poszukiwanego Polaka. Belgijski wymiar sprawiedliwości uznał
+                    działania jego ludzi za funkcjonowanie nielegalnego oddziału paramilitarnego.
+                    • Nielegalna działalność detektywistyczna (wyrok z 2018 r.). Po utracie licencji Rutkowski nadal
+                    prowadził działalność, wystawiając klientom faktury za „usługi doradcze i konsultacyjne”. Sąd skazał
+                    go prawomocnie na 1 rok więzienia w zawieszeniu na 5 lat oraz wysoką grzywnę (ponad 1,4 mln zł).
+                    • Sprawa o bezprawne pozbawienie wolności w Bytomiu (2017). Został skazany na karę więzienia w
+                    zawieszeniu m.in. za przekroczenie uprawnień podczas akcji zatrzymania osób podejrzewanych o
+                    wymuszanie haraczu.
+                    • Proces dotyczący rzekomego oszustwa z 2019 r. (uniewinnienie w 2025 r.). Po trwającym sześć lat
+                    procesie sąd uniewinnił go od zarzutów związanych z interwencją podjętą na prośbę znajomego, który
+                    twierdził, że padł ofiarą wyłudzenia.
+                    • Proces z redaktorem naczelnym portalu Goniec (2025). Rutkowski oskarżył dziennikarzy o
+                    zniesławienie po publikacji reportaży śledczych opisujących osoby czujące się oszukane przez jego
+                    biuro doradcze. Sąd przyznał rację dziennikarzom, uznając, że nie doszło do zniesławienia.
+
+                </div>
+            </div>
+        </section>
+        <section id="Historia">
+            <h1>Historia</h1>
+            <ul class="list-group">
+                <h3>Początki</h3>
+  <li class="list-group list-group-flush">
+Krzysztof Rutkowski (ur. 6 kwietnia 1960 w Teresinie) to polski przedsiębiorca, były milicjant, polityk i najpopularniejszy w kraju celebryta-detektyw. Jego życiorys łączy służbę w organach PRL, spektakularne akcje detektywistyczne, karierę parlamentarną oraz liczne procesy sądowe</li>
+    <h3>Lata 80. – Młodość i służba w Milicji Obywatelskiej</h3>
+<li class="list-group-item">1960–1980. Przyszedł na świat w Teresinie pod Sochaczewem, gdzie ukończył Technikum Mechanizacji Rolnictwa.</li>
+  <li class="list-group-item">Lata 80. Wstąpił do Milicji Obywatelskiej, gdzie przez kilka lat służył również w strukturach ZOMO. Pod koniec dekady wyjechał do Austrii i założył w Wiedniu własną agencję detektywistyczną.</li>
+  <h3>Lata 90. – Początki prywatnego detektywistyki w Polsce</h3>
+  <li class="list-group-item">1990. Po powrocie do kraju założył w Polsce Biuro Detektywistyczne „Rutkowski”, stając się pionierem tej branży po transformacji ustrojowej.</li>
+  <li class="list-group-item">Lata 90. Zasłynął głośnymi akcjami odzyskiwania skradzionych luksusowych samochodów oraz uwalniania porwanych osób, często działając z udziałem kamer i grup szturmowych.</li>
+  <h3>Lata 2001–2005 – Kariera telewizyjna i polityczna</h3>
+  <li class="list-group-item">2001. Rozpoczął współpracę ze stacją TVN, która zaczęła emitować popularny serial dokumentalny Detektyw, pokazujący kulisy pracy jego biura. W tym samym roku uzyskał mandat posła na Sejm IV kadencji z listy partii Samoobrona.</li>
+  <li class="list-group-item">2002. Po wejściu w życie ustawy o usługach detektywistycznych przekształcił swoją firmę w Biuro Doradcze „Rutkowski”.</li>
+  <li class="list-group-item">2004. Przez kilka miesięcy pełnił funkcję posła do Parlamentu Europejskiego V kadencji (w okresie przejściowym po akcesji Polski do UE</li>
+  <h3>Lata 2006–2018 – Głośne śledztwa, problemy z prawem i utrata licencji</h3>
+  <li class="list-group-item">2006–2007. Został zatrzymany w sprawie powiązań ze śląską mafią paliwową i spędził kilka miesięcy w areszcie tymczasowym. W 2007 roku usłyszał również wyrok skazujący w Belgii za bezprawne zatrzymanie poszukiwanego Polaka.</li>
+  <li class="list-group-item">2009–2010. Decyzją policji utracił licencję detektywa, co nie powstrzymało go przed dalszym prowadzeniem działalności doradczej i medialnej.</li>
+  <li class="list-group-item">2012. Stał się główną postacią medialną podczas głośnej sprawy śmierci półrocznej Magdy z Sosnowca, doprowadzając przed kamerami do przyznania się matki dziecka (Katarzyny Waśniewskiej). Zaangażował się także w poszukiwania zaginionej Iwony Wieczorek oraz później Ewy Tylman (2015)</li>
+  <li class="list-group-item">2013 Sąd Apelacyjny w Katowicach skazał go prawomocnie na karę 1,5 roku pozbawienia wolności w sprawie dotyczącej prania brudnych pieniędzy i wystawiania fikcyjnych faktur dla mafii paliwowej</li>
+  <li class="list-group-item">2018. Został prawomocnie skazany na rok więzienia w zawieszeniu za prowadzenie działalności detektywistycznej bez wymaganego wpisu do rejestru</li>
+  <h3>Lata 2019–2026 – Życie celebryckie, studia i odzyskanie licencji</h3>
+  <li class="list-group-item">2019. Wziął głośny, szeroko relacjonowany w mediach ślub z Mają Plich.</li>
+  <li class="list-group-item">2020–2022. Rozwijał aktywność medialną, m.in. prowadząc program kryminalny w Superstacji (2020) oraz występując w programie rozrywkowym Dancing with the Stars. Taniec z gwiazdami (2022).</li>
+  <li class="list-group-item">2026. Ukończył studia na kierunku bezpieczeństwo narodowe w Akademii Nauk Stosowanych Gospodarki Krajowej w Kutnie. W lipcu tego samego roku, po 17 latach przerwy, oficjalnie odzyskał licencję detektywa, czemu towarzyszyły doniesienia medialne o błędzie formalnym policji przy jej odebraniu w 2009 roku</li>
+</ul>
+<section id="Afery" class="container mt-5">
+  <div class="accordion mt-5" id="accordionExample">
+    
+    <!-- Element 1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          Śląska mafia paliwowa.
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>Była to jedna z najpoważniejszych spraw w karierze Rutkowskiego, w której zarzucono mu pranie brudnych pieniędzy oraz powoływanie się na wpływy w instytucjach państwowych. W 2013 roku sąd prawomocnie skazał go na 1,5 roku więzienia, 90 tysięcy złotych grzywny oraz przepadek 2,3 mln zł, a w 2015 roku Sąd Najwyższy oddalił jego kasację</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Element 2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+          Nielegalna działalność detektywistyczna.
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>Po utracie licencji detektywa w 2010 roku Rutkowski nadal prowadził swoje biuro pod szyldem usług doradczych. We wrześniu 2017 roku sąd skazał go za bezprawne prowadzenie działalności detektywistycznej i bezprawne pozbawienie wolności na rok więzienia w zawieszeniu na pięć lat.</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Element 3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          Śledztwo portalu Goniec i przegrany proces.
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>W październiku 2024 roku dziennikarze serwisu Goniec opublikowali materiał o fakturowaniu przez Rutkowskiego zleceń jako „konsultacji i doradztwa”, w wyniku czego miał naciągnąć ponad 200 klientów, a karę zamieniono mu na wysoką grzywnę spłacaną w ratach. Rutkowski oskarżył redaktora naczelnego o zniesławienie, jednak w październiku 2025 roku przegrał sprawę w warszawskim sądzie.</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Element 4 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+          Wyrok w Belgii.
+        </button>
+      </h2>
+      <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>W czerwcu 2007 roku sąd w Antwerpii skazał Rutkowskiego na 1,5 roku więzienia za bezprawne zatrzymanie poszukiwanego Polaka na terenie Belgii. Belgijski wymiar sprawiedliwości uznał działanie jego grupy za nielegalne funkcjonowanie prywatnego oddziału paramilitarnego.</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Element 5 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+          Zarzuty wyłudzenia 15 tys. euro.
+        </button>
+      </h2>
+      <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>W styczniu 2025 roku łódzka prokuratura wszczęła śledztwo po doniesieniach medialnych, według których celebryta miał wyłudzić pieniądze od klientki, wykorzystując swój wizerunek medialny</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Element 6 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+          Sprawa Michała Kołodziejczaka.
+        </button>
+      </h2>
+      <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>W październiku 2026 roku, po wybuchu afery wokół oskarżeń byłych współpracownic pod adresem posła Michała Kołodziejczaka, Rutkowski stanął w jego obronie, zorganizował konferencję w Sejmie i złożył zawiadomienie do prokuratury dotyczące korupcji polityków oraz wiceministra Cezarego Tomczyka. W listopadzie 2026 roku warszawska prokuratura odmówiła wszczęcia śledztwa w tej sprawie, uznając twierdzenia Rutkowskiego za niewiarygodne i pozbawione dowodów.</strong>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+    </main>
+
+
+    <footer class="bg-body-tertiary border-top py-4 mt-5">
+        <div class="container text-center text-muted small">
+            Copyrighted by zolw. All rights reserved 2026.
+        </div>
+    </footer>
+</body>
+
+</html>
